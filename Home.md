@@ -1,5 +1,5 @@
 # Zorin preseed
 The scripts and the preseed-files will work with the most Installimages. The only exceptions are the *sysbench* commands. They are used to graduate the system. The sysbench paket isn't installed on a normal livesystem. In our image, we have installed sysbench and vlc in addition to the standard packages. Additionally we had configured vlc as standard mediaplayer. In the livesystem is the time until a suspend set to 0, to deactivate the suspend and screensaver.
 
-#About Us
+# About Us
 We are a charity project from Switzerland. We take old Laptops, delete the old datas and set up a new operating system. The system then are given away to people in need. To minimize oure time at the individual laptop, we use preseeding and scripts. In regard of open-source we decided to made our files public. The favorite step would have been, to made the hole image public, but it is to huge for GitHub. So it was decided to make our changes public and we had achieved them. Since we work for the project in our spare time, the changes won't be regulary. We test every image, bevor we public the cahnges.
